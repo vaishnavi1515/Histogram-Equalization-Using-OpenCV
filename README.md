@@ -94,13 +94,6 @@ plt.imshow(img_eq[:,:,::-1]); plt.title('Equalized Image');plt.show()
 plt.hist(img_eq.ravel(),256,range = [0, 256]); plt.title('Histogram Equalized');plt.show()
 ```
 
-### Developed By:
-**Name:** PRIYANKA P
-
-### Register No:
-212224230212
----
-
 ##  Output
 
 ### Grayscale Histogram Equalization
